@@ -1,0 +1,3 @@
+Preserved exact observer coordinates, velocities, and spectral values when
+calling ``SpectralCoord.with_observer_stationary_relative_to()`` with an
+equivalent colocated observer frame.
